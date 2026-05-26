@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Wednesday: GitHub Collaboration Session
+=======
+Wednesday: Merge Conflict Practice Session
+>>>>>>> conflict-update
